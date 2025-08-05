@@ -1,0 +1,62 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Event Hub</title>
+</head>
+
+<body>
+<header>
+    <h1>Event Hub</h1>
+    <nav>
+        <ul>
+            <li><a href="#upcoming-events">Upcoming Events</a></li>
+    <li><a href="#past-events">Past Events</a></li>
+
+        </ul>
+    </nav>
+</header>
+<main>
+    <section id="upcoming-events">
+        <h2>Upcoming Events</h2>
+        <article>
+  <h3>Summer Music Festival</h3>
+  <p>Join us for a day of live music, food trucks, and fun activities for all ages.</p>
+  <p><em>Date: July 15, 2025</em></p>
+</article>
+
+<article>
+  <h3>Art & Craft Exhibition</h3>
+  <p>Explore a variety of handmade artwork and crafts by local artists and artisans.</p>
+  <p><em>Date: August 5, 2025</em></p>
+</article>
+
+    </section>
+    <section id="past-events">
+  <h2>Past Events</h2>
+
+  <article>
+    <h3>Spring Food Carnival</h3>
+    <p>A delicious day filled with food stalls, live cooking demos, and family games.</p>
+    <p><em>Date: March 10, 2025</em></p>
+    <img src="https://cdn.freecodecamp.org/curriculum/labs/past-event1.jpg" alt="People enjoying food at a carnival">
+  </article>
+
+  <article>
+    <h3>Winter Art Gala</h3>
+    <p>Local artists displayed stunning artwork and interactive installations.</p>
+    <p><em>Date: January 22, 2025</em></p>
+    <img src="https://cdn.freecodecamp.org/curriculum/labs/past-event2.jpg" alt="Visitors viewing art in a gallery">
+  </article>
+</section>
+
+</main>
+</body>
+
+</html>
+
+** end of index.html **
+

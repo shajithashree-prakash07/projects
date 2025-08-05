@@ -1,0 +1,67 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Email Confidential</title>
+  <style>
+    #email {
+      box-sizing: border-box;
+      width: 500px;
+      padding: 50px;
+      margin-top: 50px;
+      border: 2px solid black;
+      font-family: system-ui, sans-serif;
+    }
+
+    #confidential,
+    #top-secret {
+      display: inline-block;
+      padding: 10px;
+      margin-left: 10px;
+      border: 1px solid red;
+      transform: rotate(-5deg);
+      font-weight: bold;
+      text-align: center;
+    }
+
+    #top-secret {
+      transform: rotate(5deg);
+      border-color: darkred;
+    }
+
+    .blurred {
+      filter: blur(3px);
+    }
+  </style>
+</head>
+<body>
+  <main id="email">
+    <div id="confidential">CONFIDENTIAL</div>
+    <div id="top-secret">TOP SECRET</div>
+
+    <p>
+      This is the first paragraph with some <span class="blurred">sensitive</span> content that should be partially obscured.
+    </p>
+
+    <p>
+      The second paragraph includes multiple blur spans: <span class="blurred">classified</span> and another <span class="blurred">internal</span> note to demonstrate usage.
+    </p>
+
+    <p>
+      Finally, a third paragraph containing a <span class="blurred">hidden</span> remark before closing the message.
+    </p>
+  </main>
+</body>
+</html>
+
+
+** end of index.html **
+
+** start of styles.css **
+
+
+
+** end of styles.css **
+

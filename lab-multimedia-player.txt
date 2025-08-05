@@ -1,0 +1,53 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multimedia Showcase</title>
+</head>
+<body>
+
+  <!-- Main Title -->
+  <h1>Media Playback Page</h1>
+
+  <!-- First Section: Audio -->
+  <section>
+    <h2>Now Playing: Sailing Away</h2>
+    <audio controls aria-label="Sailing Away by unknown artist">
+      <source src="https://cdn.freecodecamp.org/curriculum/js-music-player/sailing-away.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </section>
+
+  <!-- Second Section: Video -->
+  <section>
+    <h2>Now Playing: What is the map() method and how does it work?</h2>
+    <video 
+      controls 
+      width="640" 
+      aria-label="Video explaining the JavaScript map method">
+      <source src="https://cdn.freecodecamp.org/curriculum/labs/What is the map method and how does it work.mp4" type="video/mp4">
+      <track 
+        src="subtitles.vtt" 
+        kind="subtitles" 
+        srclang="en" 
+        label="English Subtitles">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- Third Section: Transcript -->
+  <section>
+    <h2>Transcript</h2>
+    <p>
+      In this video, we explore the JavaScript <code>map()</code> method. The <code>map()</code> method creates a new array by calling a provided function on every element in the original array. This is useful when you want to transform data in an array without mutating the original. For example, you can use <code>map()</code> to multiply each number in an array by 2, or extract specific properties from an array of objects.
+    </p>
+  </section>
+
+</body>
+</html>
+
+
+** end of index.html **
+

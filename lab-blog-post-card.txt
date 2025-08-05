@@ -1,0 +1,84 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog Post Card</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="blog-post-card">
+    <img 
+      class="post-img" 
+      src="https://cdn.freecodecamp.org/curriculum/labs/cover-photo.jpg" 
+      alt="Cover photo of the blog post"
+    >
+
+    <div class="post-content">
+      <h2 class="post-title">The Beauty of Simplicity</h2>
+      <p class="post-excerpt">
+        Discover how embracing simplicity in life and design can lead to clarity, peace, and creativity.
+      </p>
+      <a href="#" class="read-more">Read More</a>
+    </div>
+  </div>
+
+</body>
+</html>
+
+
+** end of index.html **
+
+** start of styles.css **
+
+/* Blog Post Card */
+.blog-post-card {
+  background-color: white;
+  border-radius: 10px;
+  width: 400px;
+  text-align: left;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Image */
+.post-img {
+  width: 100%;
+  border-bottom: 2px solid #ddd;
+  display: block;
+}
+
+/* Content Area */
+.post-content {
+  padding: 16px;
+}
+
+/* Title and Excerpt */
+.post-title,
+.post-excerpt {
+  color: #333; /* Custom text color */
+  margin: 12px 0;
+}
+
+/* Read More Button */
+.read-more {
+  color: white;
+  background-color: #0077cc;
+  padding: 10px 16px;
+  margin: 12px 0;
+  border-radius: 6px;
+  display: inline-block;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover Effect */
+.read-more:hover {
+  background-color: #005fa3;
+}
+
+
+** end of styles.css **
+

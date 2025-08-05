@@ -1,0 +1,85 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Flyer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="https://cdn.freecodecamp.org/curriculum/labs/event.jpg" alt="Event Banner">
+    <h1>Summer Fest 2025</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Live Music</h2>
+      <p>Enjoy live performances from top artists in an open-air venue!</p>
+    </section>
+
+    <section>
+      <h2>Food & Drinks</h2>
+      <p>Sample delicious bites and refreshing drinks from local vendors.</p>
+    </section>
+
+    <hr>
+  </main>
+</body>
+</html>
+
+
+** end of index.html **
+
+** start of styles.css **
+
+/* Body layout */
+body {
+  padding: 50px 0;
+  margin: 0 auto;
+  width: 90vw;
+  min-height: calc(100vh - 100px); /* 50px top + 50px bottom padding */
+  font-family: sans-serif;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+/* Header layout */
+header img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-top: 20px;
+}
+
+/* Section styling */
+section {
+  width: 80%;
+  margin: 30px auto;
+  padding: 15px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* HR styling */
+hr {
+  width: 80%;
+  margin: 40px auto;
+  border: none;
+  border-top: 2px solid #ccc;
+}
+
+
+** end of styles.css **
+

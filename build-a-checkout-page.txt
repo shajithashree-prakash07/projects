@@ -1,0 +1,35 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Checkout Page</title>
+</head>
+
+<body>
+<h1>Checkout</h1>
+<section>
+    
+    <img src="https://cdn.freecodecamp.org/curriculum/labs/cube.jpg" alt="img">
+    <h2>Your Cart</h2>
+</section>
+
+<section>
+    <h2> Payment Information</h2>
+    <form>
+        <label for="card-name">Name on Card:</label>
+        <input type="text" id="card-name" name="card-name"required
+        aria-required="true">
+        <label for="card-number">Card Number:</label>
+        <input type="text" id="card-number" name="card-number" required
+        aria-required="true">
+    </form>
+</section>
+</body>
+
+</html>
+
+** end of index.html **
+

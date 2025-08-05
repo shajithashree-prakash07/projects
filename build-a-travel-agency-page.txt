@@ -1,0 +1,119 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang ="en">
+  <head>
+    <meta name="description" content="Discover affordable and customizable Coorg tour packages from Coimbatore, including multi-day getaways, sightseeing combos, and luxury stays.">
+
+    <meta charset="utf-8">
+    <title>Travel Agency Page</title>
+  </head>
+  <body>
+  <h1>COORG</h1>
+  <p>Kodagu also know as Coorg is the "Scotland of India". Coorg is located on the eastern slopes of the Western Ghats. Kodagu shares its border with 6 different districts of India. The region is picturesque with coffee estates, pepper and vanilla plantation with a small cultivation of tea which forms the crops of the region. It is a small hill station with an altitude of 1150 metres above sea level.
+
+Tadiandamol is the highest peak in the district of Coorg. River Kaveri (which originates in Talakaveri) and her tributaries drain most parts of Kodagu. Coorg Tour helps in exploring various traditions, cultures, adventures, wildlife, mountains, rivers and much more. Thats one hell of an experience!
+
+The first Prime Minister of India Pandit Jawaharlal Nehru during his visit to Coorg in the 1950’s praised Coorg for offering to the nation the greatest generals such as late Field Marshal K.M. Cariappa and General K.S. Thimayya and as a land known for its beautiful and comely women. Coorg is the Coffee Bowl of the country as it accounts for nearly 40 per cent of the country’s total coffee production. This land is also called by many as the “Scotland of India” for its sheer natural beauty.</p>
+<h2>Packages</h2>
+<p>
+   Quick 2–3 Day Getaways
+TrippyIgloo – 2 Days / 1 Night
+
+"Amazing Coorg Tour Package" starting at ₹4,899 per person 
+reddit.com
++14
+trippyigloo.com
++14
+traveltriangle.com
++14
+hellotravel.com
+.
+
+2 Days / 2 Nights package from ₹6,499 .
+
+ShubhTTC – 2 Nights / 3 Days in Coorg
+
+Standard stay ₹6,000 per adult · Deluxe from ₹9,000 
+shubhttc.com
+ritualholidays.com
+.
+
+Coorg Tourism (local operator cab-inclusive) – Day excursions
+
+1‑Day Dubare tour starts ₹2,299, full-day Talakaveri tour ₹1,999 (per car, up to 4 people) <br><br>
+.
+
+🌄 Mid‑Length 3–4 Day Tours
+TravelTriangle – Coorg + Mysore (4 D/3 N)
+
+₹15,714–₹17,080 per person (twin share) 
+reddit.com
++7
+traveltriangle.com
++7
+reddit.com
++7
+.
+
+Includes 3-star hotels, meals, transfers, sightseeing.
+
+TrippyIgloo – 3 N / 4 D Coorg sightseeing
+
+From ₹7,500 per person 
+traveltriangle.com
+.
+
+ShubhTTC – 3 N / 4 D in Coorg
+
+Starting at ₹9,000 per person <br><br>
+🚌 Private Vehicle Packages (3–6 Days)
+CoimbatoreCityTaxi – 4D/3N
+
+From ₹11,000–₹19,450 depending on car model (Innova ₹19,450) 
+tripclap.com
++8
+coimbatorecitytaxi.com
++8
+hellotravel.com
++8
+.
+
+Coimbatore Taxi (via their site) – 6 Days Package (Coimbatore → Ooty → Wayanad → Coorg → Bangalore)
+
+Swift/Etios sedan ₹21,900, Innova ₹28,650, Crysta ₹39,640 <br><br>
+</p>
+<ul>
+  <li><a href="https://www.freecodecamp.org/learn" target="_blank">Group Travels</a></li>
+  <li><a href="https://www.freecodecamp.org/learn" target="_blank">Private Tours</a></li>
+</ul>
+
+
+  
+</ul>
+<h2>Top Itineraries</h2>
+<figure>
+    <a href="https://www.freecodecamp.org/learn" target="_blank">
+      <img src="https://via.placeholder.com/250x150?text=Coorg+2D1N" alt="Coorg 2-Day Package">
+    </a>
+    <figcaption>Coorg Express (2 Days / ₹4,899)</figcaption>
+  </figure>
+
+  <figure>
+    <a href="https://www.freecodecamp.org/learn" target="_blank">
+      <img src="https://cdn.freecodecamp.org/curriculum/labs/alps.jpg" alt="Coorg & Mysore Tour">
+    </a>
+    <figcaption>Coorg + Mysore (4 Days / ₹15,714)</figcaption>
+  </figure>
+
+  <figure>
+    <a href="https://www.freecodecamp.org/learn" target="_blank">
+      <img src="https://cdn.freecodecamp.org/curriculum/labs/sea.jpg" alt="Multi-Destination Tour">
+    </a>
+    <figcaption>Ooty-Coorg-Mysore Combo (5 Days / ₹20,883)</figcaption>
+  </figure>
+  </body>
+ </html>
+
+** end of index.html **
+
